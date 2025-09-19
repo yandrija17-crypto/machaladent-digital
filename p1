@@ -1,0 +1,106 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>MachalaDent Digital</title>
+  <style>
+    body {font-family: Arial, sans-serif; margin:0; color:#333; line-height:1.6;}
+    header {background:#0077b6; color:#fff; text-align:center; padding:40px 20px;}
+    nav {display:flex; justify-content:center; gap:20px; background:#023e8a; position:sticky; top:0;}
+    nav a {color:#fff; text-decoration:none; padding:14px 20px;}
+    nav a:hover {background:#0096c7;}
+    section {padding:40px 20px; max-width:1000px; margin:auto;}
+    h2 {color:#0077b6;}
+    .grid {display:grid; grid-template-columns:repeat(auto-fit, minmax(250px,1fr)); gap:20px;}
+    .card {background:#f1f1f1; border-radius:10px; padding:20px; transition:.3s; cursor:pointer;}
+    .card:hover {background:#e0f7fa; transform:scale(1.03);}
+    footer {background:#023e8a; color:#fff; text-align:center; padding:20px;}
+    .hero {position:relative; height:500px; background:url('https://images.unsplash.com/photo-1588776814546-ec7fe9e5a63e?auto=format&fit=crop&w=1350&q=80') center/cover;}
+    .hero-overlay {position:absolute; inset:0; background:rgba(0,0,0,0.5); color:#fff; display:flex; flex-direction:column; align-items:center; justify-content:center; text-align:center; padding:20px;}
+    .btn {background:#fff; color:#023e8a; padding:12px 24px; border:none; border-radius:8px; cursor:pointer; margin-top:20px;}
+    .btn:hover {background:#e0e0e0;}
+    .contact p {margin:10px 0;}
+    .socials a {margin-right:15px; color:#0077b6; text-decoration:none; font-weight:bold;}
+  </style>
+</head>
+<body>
+
+<header>
+  <h1>MachalaDent Digital</h1>
+  <p>Innovación y salud dental al alcance de tu sonrisa</p>
+</header>
+
+<nav>
+  <a href="#nosotros">Nosotros</a>
+  <a href="#servicios">Servicios</a>
+  <a href="#herramientas">Herramientas</a>
+  <a href="#experiencia">Experiencia</a>
+  <a href="#contacto">Contacto</a>
+</nav>
+
+<section class="hero">
+  <div class="hero-overlay">
+    <h2>Transformando la Odontología en Machala</h2>
+    <p>Tecnología, confianza y atención profesional para tu sonrisa.</p>
+    <button class="btn" onclick="window.open('https://machaladentdigital.com/agendar','_blank')">Agendar Cita Online</button>
+  </div>
+</section>
+
+<section id="nosotros">
+  <h2>Sobre Nosotros</h2>
+  <p>MachalaDent Digital es la clínica odontológica moderna de Machala, Ecuador. Fusionamos experiencia profesional con herramientas digitales para brindar atención rápida, transparente y personalizada. Nuestro compromiso es transformar la forma en que cuidas tu salud bucal.</p>
+</section>
+
+<section id="servicios">
+  <h2>Nuestros Servicios</h2>
+  <div class="grid">
+    <div class="card" onclick="window.open('https://machaladentdigital.com/servicios/odontologia-general','_blank')"><h3>Odontología General</h3><p>Prevención y tratamientos básicos.</p></div>
+    <div class="card" onclick="window.open('https://machaladentdigital.com/servicios/ortodoncia','_blank')"><h3>Ortodoncia</h3><p>Alineación dental profesional.</p></div>
+    <div class="card" onclick="window.open('https://machaladentdigital.com/servicios/endodoncia','_blank')"><h3>Endodoncia</h3><p>Tratamientos de conductos.</p></div>
+    <div class="card" onclick="window.open('https://machaladentdigital.com/servicios/odontopediatria','_blank')"><h3>Odontopediatría</h3><p>Atención dental para niños.</p></div>
+    <div class="card" onclick="window.open('https://machaladentdigital.com/servicios/cirugia-dental','_blank')"><h3>Cirugía Dental</h3><p>Procedimientos quirúrgicos seguros.</p></div>
+    <div class="card" onclick="window.open('https://machaladentdigital.com/servicios/estetica-dental','_blank')"><h3>Estética Dental</h3><p>Blanqueamiento y más.</p></div>
+  </div>
+</section>
+
+<section id="herramientas">
+  <h2>Herramientas Digitales</h2>
+  <div class="grid">
+    <div class="card" onclick="window.open('https://machaladentdigital.com/citas','_blank')"><h3>Gestión de Citas Online</h3><p>Agenda con recordatorios automáticos.</p></div>
+    <div class="card" onclick="window.open('https://machaladentdigital.com/expediente','_blank')"><h3>Expediente Clínico Electrónico</h3><p>Accede a tu historial clínico.</p></div>
+    <div class="card" onclick="window.open('https://machaladentdigital.com/chatbot','_blank')"><h3>IA y Chatbots</h3><p>Asistencia digital 24/7.</p></div>
+    <div class="card" onclick="window.open('https://machaladentdigital.com/tienda','_blank')"><h3>E-commerce Dental</h3><p>Compra productos recomendados.</p></div>
+  </div>
+</section>
+
+<section id="experiencia">
+  <h2>Experiencia del Cliente 2.0</h2>
+  <div class="grid">
+    <div class="card" onclick="window.open('https://machaladentdigital.com/experiencia/agendamiento-inteligente','_blank')"><h3>Agendamiento Inteligente</h3><p>Reserva en tiempo real.</p></div>
+    <div class="card" onclick="window.open('https://machaladentdigital.com/experiencia/recordatorios','_blank')"><h3>Recordatorios Multicanal</h3><p>WhatsApp, email y app.</p></div>
+    <div class="card" onclick="window.open('https://machaladentdigital.com/experiencia/historial','_blank')"><h3>Historial en Línea</h3><p>Consulta tus radiografías y presupuestos.</p></div>
+    <div class="card" onclick="window.open('https://machaladentdigital.com/experiencia/gamificacion','_blank')"><h3>Gamificación</h3><p>Acumula puntos y descuentos.</p></div>
+    <div class="card" onclick="window.open('https://machaladentdigital.com/experiencia/post-tratamiento','_blank')"><h3>Atención Post-Tratamiento</h3><p>Tutoriales y encuestas digitales.</p></div>
+    <div class="card" onclick="window.open('https://machaladentdigital.com/experiencia/soporte','_blank')"><h3>Soporte 24/7</h3><p>Chatbots y asistencia humana.</p></div>
+  </div>
+</section>
+
+<section id="contacto" class="contact">
+  <h2>Contacto</h2>
+  <p><strong>Dirección:</strong> Av. 25 de Junio y Rocafuerte, Machala, Ecuador</p>
+  <p><strong>Teléfonos:</strong> +593 7 370 1122 | +593 99 456 7890</p>
+  <p><strong>Email:</strong> contacto@machaladentdigital.com</p>
+  <div class="socials">
+    <a href="https://facebook.com/machaladentdigital" target="_blank">Facebook</a>
+    <a href="https://instagram.com/machaladentdigital" target="_blank">Instagram</a>
+    <a href="https://twitter.com/machaladent" target="_blank">Twitter</a>
+  </div>
+</section>
+
+<footer>
+  <p>&copy; 2025 MachalaDent Digital - Innovación en Salud Bucal</p>
+</footer>
+
+</body>
+</html>
