@@ -1,0 +1,125 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>MachalaDent Digital</title>
+  <style>
+    body {
+      font-family: Arial, sans-serif;
+      margin: 0;
+      line-height: 1.6;
+      color: #333;
+    }
+    header {
+      background: #0077b6;
+      color: #fff;
+      padding: 20px;
+      text-align: center;
+    }
+    nav {
+      display: flex;
+      justify-content: center;
+      background: #023e8a;
+    }
+    nav a {
+      color: #fff;
+      padding: 14px 20px;
+      text-decoration: none;
+      transition: 0.3s;
+    }
+    nav a:hover {
+      background: #0096c7;
+    }
+    section {
+      padding: 40px 20px;
+      max-width: 1000px;
+      margin: auto;
+    }
+    h2 {
+      color: #0077b6;
+    }
+    .services, .tools, .experience {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+      gap: 20px;
+    }
+    .card {
+      background: #f1f1f1;
+      padding: 20px;
+      border-radius: 10px;
+    }
+    footer {
+      text-align: center;
+      background: #023e8a;
+      color: #fff;
+      padding: 15px;
+      margin-top: 20px;
+    }
+  </style>
+</head>
+<body>
+
+<header>
+  <h1>MachalaDent Digital</h1>
+  <p>Transformando la experiencia odontológica en Machala</p>
+</header>
+
+<nav>
+  <a href="#nosotros">Nosotros</a>
+  <a href="#servicios">Servicios</a>
+  <a href="#herramientas">Herramientas Digitales</a>
+  <a href="#experiencia">Experiencia del Cliente</a>
+  <a href="#contacto">Contacto</a>
+</nav>
+
+<section id="nosotros">
+  <h2>Sobre Nosotros</h2>
+  <p>MachalaDent Digital es la evolución tecnológica de la clínica MachalaDent, un centro odontológico de referencia en Machala. Nuestra misión es brindar una experiencia innovadora, ágil y accesible mediante herramientas digitales avanzadas.</p>
+</section>
+
+<section id="servicios">
+  <h2>Servicios</h2>
+  <div class="services">
+    <div class="card"><h3>Odontología General</h3><p>Prevención, diagnósticos y tratamientos básicos.</p></div>
+    <div class="card"><h3>Ortodoncia</h3><p>Tratamientos correctivos de alineación dental.</p></div>
+    <div class="card"><h3>Endodoncia</h3><p>Tratamientos de conductos y salud de las raíces.</p></div>
+    <div class="card"><h3>Odontopediatría</h3><p>Atención especializada para niños.</p></div>
+    <div class="card"><h3>Cirugía y Estética Dental</h3><p>Blanqueamientos, implantes y procedimientos avanzados.</p></div>
+  </div>
+</section>
+
+<section id="herramientas">
+  <h2>Herramientas Digitales</h2>
+  <div class="tools">
+    <div class="card"><h3>Gestión de Citas Online</h3><p>Agenda tus citas desde la web o la app con recordatorios automáticos.</p></div>
+    <div class="card"><h3>Expediente Clínico Electrónico</h3><p>Accede a tu historial, diagnósticos y radiografías en línea.</p></div>
+    <div class="card"><h3>IA y Chatbots</h3><p>Respuestas rápidas 24/7 y diagnósticos preliminares inteligentes.</p></div>
+    <div class="card"><h3>E-commerce</h3><p>Compra en línea productos de cuidado dental recomendados.</p></div>
+  </div>
+</section>
+
+<section id="experiencia">
+  <h2>Experiencia del Cliente 2.0</h2>
+  <div class="experience">
+    <div class="card"><h3>Agendamiento Inteligente</h3><p>Elige especialista, tratamiento y horario en tiempo real.</p></div>
+    <div class="card"><h3>Recordatorios Multicanal</h3><p>Notificaciones por WhatsApp, email y app.</p></div>
+    <div class="card"><h3>Historial en Línea</h3><p>Consulta tus radiografías y presupuestos en cualquier momento.</p></div>
+    <div class="card"><h3>Gamificación y Fidelización</h3><p>Acumula puntos y canjéalos por descuentos.</p></div>
+    <div class="card"><h3>Atención Post-Tratamiento</h3><p>Tutoriales y encuestas digitales de satisfacción.</p></div>
+  </div>
+</section>
+
+<section id="contacto">
+  <h2>Contacto</h2>
+  <p><strong>Dirección:</strong> Machala, Ecuador</p>
+  <p><strong>Teléfono:</strong> +593 999 999 999</p>
+  <p><strong>Email:</strong> contacto@machaladentdigital.com</p>
+</section>
+
+<footer>
+  <p>&copy; 2025 MachalaDent Digital - Innovación en Salud Bucal</p>
+</footer>
+
+</body>
+</html>
